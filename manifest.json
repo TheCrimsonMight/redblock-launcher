@@ -22,9 +22,9 @@
     }
   ],
   "launcher": {
-    "version": "1.3.2",
-    "remoteZipUrl": "https://raw.githubusercontent.com/TheCrimsonMight/redblock-launcher/main/launcher/launcher-1.3.2.zip",
-    "sha256": "19c5d22c48641feb693e7ce8466b035f7fd06fbd73dea029d554db03da29cc11",
-    "size": 1179572
+    "version": "1.4.1",
+    "remoteZipUrl": "https://raw.githubusercontent.com/TheCrimsonMight/redblock-launcher/main/launcher/launcher-1.4.1.zip",
+    "sha256": "7d826bd8a2e74b21866c88465b88ae92abaf59d9a0ca044be56529aa0bef2688",
+    "size": 1193570
   }
 }
