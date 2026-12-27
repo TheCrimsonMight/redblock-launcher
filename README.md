@@ -1,8 +1,8 @@
 <img src="logo.png" width="96" alt="">
 
-# RedBlock Studios
+# Red Block Interactive
 
-The home of the RedBlock Launcher and its games.
+The home of the Red Block Launcher and its games.
 
 **To play:** download `RedBlock-Launcher.zip` from the [releases](../../releases), unpack it, open `RedBlock Launcher.exe` and press Download. New versions show up in the launcher by themselves.
 
