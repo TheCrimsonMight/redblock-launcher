@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "games": [
+    {
+      "id": "pieces-demo",
+      "title": "Pieces demo",
+      "engine": "Web",
+      "description": "",
+      "patchNotes": "",
+      "coverImage": "",
+      "launchTarget": "index.html",
+      "version": "1.1",
+      "remoteZipUrl": "https://raw.githubusercontent.com/TheCrimsonMight/redblock-launcher/test/demo/demo-1.1.zip",
+      "sha256": "4c523d43c5f14e6d2e1bbd62946f732676730b70a797716f408cc63233b926e8",
+      "size": 12005969,
+      "index": {
+        "url": "https://raw.githubusercontent.com/TheCrimsonMight/redblock-launcher/test/demo/demo-1.1.files.json",
+        "sha256": "ed5f5e1c3b855a7c54bb992d9001fb4bf75839cd6e7d49db36b20e0378036c38",
+        "size": 5149
+      }
+    }
+  ],
+  "launcher": {
+    "version": "1.3.1",
+    "remoteZipUrl": "https://raw.githubusercontent.com/TheCrimsonMight/redblock-launcher/test/launcher/launcher-1.3.1.zip",
+    "sha256": "eb33779a4fb59871f9fd413d0f6703cd371946ae5cb0b335c11d2b24cb562941",
+    "size": 1179206
+  }
+}
